@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowApp - SaaS Landing Page</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        }
+                    },
+                    animation: {
+                        float: 'float 3s ease-in-out infinite',
+                        'float-delayed': 'float 3s ease-in-out 1.5s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 antialiased font-sans transition-all duration-300">
+
+    <!-- 1 & 2. Sticky Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <span class="text-xl font-bold bg-gradient-to-r from-orange-500 to-amber-500 bg-clip-text text-transparent">+ Project</span>
+            </div>
+            <!-- Links with subtle hover color transition -->
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-600">
+                <a href="#product" class="transition-colors duration-200 hover:text-orange-600">Product</a>
+                <a href="#solutions" class="transition-colors duration-200 hover:text-orange-600">Solutions</a>
+                <a href="#resources" class="transition-colors duration-200 hover:text-orange-600">Resources</a>
+                <a href="#pricing" class="transition-colors duration-200 hover:text-orange-600">Pricing</a>
+                <a href="#events" class="transition-colors duration-200 hover:text-orange-600">Events</a>
+                <a href="#contact" class="transition-colors duration-200 hover:text-orange-600">Contact</a>
+            </div>
+            <!-- Log in & Navbar CTA -->
+            <div class="flex items-center space-x-4">
+                <a href="#login" class="hidden sm:inline-block text-sm font-medium text-gray-600 transition-colors duration-200 hover:text-gray-900">Log in</a>
+                <a href="#get-started" class="bg-orange-500 hover:bg-orange-600 text-white text-sm font-medium px-4 py-2 rounded-lg shadow-sm transition-all duration-200">Get AI free</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. Hero Section with Light Orange to White Gradient Background -->
+    <section id="product" class="relative bg-gradient-to-b from-orange-100 via-orange-50/50 to-white pt-12 pb-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            
+            <!-- 4. Headline & Descriptive Paragraph -->
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight max-w-3xl mx-auto leading-tight">
+                Write, plan, share. <span class="text-orange-600">With AI at your side.</span>
+            </h1>
+            <p class="mt-6 text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto">
+                Streamline your team workflows, automate routine updates, and scale productivity seamlessly with next-generation workspace intelligence.
+            </p>
+
+            <!-- 5. Two CTA Buttons Aligned with Relative and Absolute Utilities -->
+            <div class="mt-10 relative inline-flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+                <a href="#get-ai-free" class="relative z-10 w-full sm:w-auto bg-orange-500 hover:bg-orange-600 text-white font-medium px-8 py-3.5 rounded-xl shadow-lg shadow-orange-500/25 transition-all duration-200 text-center">
+                    Get AI free
+                </a>
+                <a href="#request-demo" class="relative z-10 w-full sm:w-auto bg-white hover:bg-gray-50 text-gray-800 border border-gray-200 font-medium px-8 py-3.5 rounded-xl shadow-sm transition-all duration-200 text-center">
+                    Request a demo
+                </a>
+            </div>
+
+            <!-- 6 & 7. Dashboard Preview Image with Relative Container & Three Floating Cards -->
+            <div class="mt-16 relative max-w-5xl mx-auto">
+                <!-- Relative Container for Dashboard Preview -->
+                <div class="relative rounded-2xl border border-gray-200/80 bg-white shadow-2xl overflow-hidden p-2">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Dashboard Preview" class="rounded-xl w-full object-cover h-[350px] sm:h-[480px]">
+                </div>
+
+                <!-- Floating Card 1: Tasks Card -->
+                <div class="absolute -left-4 sm:left-6 bottom-12 bg-white/90 backdrop-blur-md border border-gray-100 shadow-xl rounded-xl p-4 flex items-center space-x-3 animate-float z-20">
+                    <div class="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center font-bold">✓</div>
+                    <div class="text-left">
+                        <p class="text-xs text-gray-500 font-medium">Completed</p>
+                        <p class="text-sm font-bold text-gray-800">12 tasks completed today</p>
+                    </div>
+                </div>
+
+                <!-- Floating Card 2: Project Status Card -->
+                <div class="absolute -right-4 sm:right-6 top-12 bg-white/90 backdrop-blur-md border border-gray-100 shadow-xl rounded-xl p-4 flex items-center space-x-3 animate-float-delayed z-20">
+                    <div class="w-3 h-3 rounded-full bg-emerald-500 animate-pulse"></div>
+                    <div class="text-left">
+                        <p class="text-xs text-gray-500 font-medium">Status</p>
+                        <p class="text-sm font-bold text-gray-800">On Track</p>
+                    </div>
+                </div>
+
+                <!-- Floating Card 3: Team Activity Card -->
+                <div class="absolute right-12 -bottom-6 bg-white/90 backdrop-blur-md border border-gray-100 shadow-xl rounded-xl p-4 hidden sm:flex items-center space-x-3 z-20">
+                    <div class="flex -space-x-2 overflow-hidden">
+                        <div class="inline-block h-7 w-7 rounded-full ring-2 ring-white bg-orange-400 text-white text-xs flex items-center justify-center font-bold">A</div>
+                        <div class="inline-block h-7 w-7 rounded-full ring-2 ring-white bg-blue-400 text-white text-xs flex items-center justify-center font-bold">B</div>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-xs text-gray-500 font-medium">Collaboration</p>
+                        <p class="text-sm font-bold text-gray-800">+5 online</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 10. Events Section (Blog Style Grid - 4 Column Responsive Grid) -->
+    <section id="events" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-gray-900">Upcoming Events & Insights</h2>
+            <p class="mt-2 text-gray-600">Catch up on our latest workshops, webinars, and product updates.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Event Card 1 -->
+            <div class="group bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="overflow-hidden h-40">
+                    <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=600&q=80" alt="Event 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                </div>
+                <div class="p-4">
+                    <span class="text-xs font-semibold text-orange-600 uppercase tracking-wider">Webinar</span>
+                    <h3 class="mt-1 text-base font-bold text-gray-900 group-hover:text-orange-600 transition-colors">AI-Driven Workflows</h3>
+                    <p class="mt-1 text-xs text-gray-500">March 15, 2027</p>
+                </div>
+            </div>
+            <!-- Event Card 2 -->
+            <div class="group bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="overflow-hidden h-40">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Event 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                </div>
+                <div class="p-4">
+                    <span class="text-xs font-semibold text-orange-600 uppercase tracking-wider">Workshop</span>
+                    <h3 class="mt-1 text-base font-bold text-gray-900 group-hover:text-orange-600 transition-colors">Mastering Tailwind CSS</h3>
+                    <p class="mt-1 text-xs text-gray-500">March 22, 2027</p>
+                </div>
+            </div>
+            <!-- Event Card 3 -->
+            <div class="group bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="overflow-hidden h-40">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="Event 3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                </div>
+                <div class="p-4">
+                    <span class="text-xs font-semibold text-orange-600 uppercase tracking-wider">Meetup</span>
+                    <h3 class="mt-1 text-base font-bold text-gray-900 group-hover:text-orange-600 transition-colors">SaaS Founders Meet</h3>
+                    <p class="mt-1 text-xs text-gray-500">April 05, 2027</p>
+                </div>
+            </div>
+            <!-- Event Card 4 -->
+            <div class="group bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="overflow-hidden h-40">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="Event 4" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                </div>
+                <div class="p-4">
+                    <span class="text-xs font-semibold text-orange-600 uppercase tracking-wider">Conference</span>
+                    <h3 class="mt-1 text-base font-bold text-gray-900 group-hover:text-orange-600 transition-colors">Global Tech Summit</h3>
+                    <p class="mt-1 text-xs text-gray-500">April 18, 2027</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact Call-To-Action (Tinted Block) -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="bg-emerald-50 rounded-3xl p-8 sm:p-12 border border-emerald-100 flex flex-col md:flex-row items-center justify-between gap-8">
+            <div>
+                <h2 class="text-3xl sm:text-4xl font-light text-gray-900 tracking-tight">123 Innovation Street, Tech Park, Haryana</h2>
+                <p class="mt-3 text-sm sm:text-base text-gray-600 font-medium">Opening Hours: Mon - Fri: 9:00 AM - 6:00 PM</p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center gap-4 w-full md:w-auto">
+                <a href="https://maps.google.com" target="_blank" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-medium px-6 py-3 rounded-xl shadow-md transition-all duration-200 text-center">
+                    Get Directions
+                </a>
+                <a href="mailto:support@flowapp.com" class="w-full sm:w-auto bg-white hover:bg-gray-50 text-emerald-800 border border-emerald-200 font-medium px-6 py-3 rounded-xl shadow-sm transition-all duration-200 text-center">
+                    Contact Us (Email)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Footer Section (Multi-column) -->
+    <footer class="bg-gray-900 text-gray-400 pt-16 pb-12 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <!-- Brand Column -->
+            <div>
+                <span class="text-2xl font-bold text-white">+ Project</span>
+                <p class="mt-4 text-sm">Empowering teams with next-gen AI workflows and smart automation tools.</p>
+                <!-- Small Social Media Icon Circles with Hover Background Effects -->
+                <div class="flex space-x-3 mt-6">
+                    <a href="#" class="w-9 h-9 rounded-full bg-gray-800 flex items-center justify-center text-white transition-colors duration-200 hover:bg-orange-500">
+                        <span class="text-xs font-bold">t</span>
+                    </a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-gray-800 flex items-center justify-center text-white transition-colors duration-200 hover:bg-orange-500">
+                        <span class="text-xs font-bold">in</span>
+                    </a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-gray-800 flex items-center justify-center text-white transition-colors duration-200 hover:bg-orange-500">
+                        <span class="text-xs font-bold">gh</span>
+                    </a>
+                </div>
+            </div>
+            <!-- Pages Column -->
+            <div>
+                <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Pages</h4>
+                <ul class="mt-4 space-y-2 text-sm">
+                    <li><a href="#product" class="transition-colors duration-200 hover:text-white">Product</a></li>
+                    <li><a href="#solutions" class="transition-colors duration-200 hover:text-white">Solutions</a></li>
+                    <li><a href="#resources" class="transition-colors duration-200 hover:text-white">Resources</a></li>
+                    <li><a href="#pricing" class="transition-colors duration-200 hover:text-white">Pricing</a></li>
+                </ul>
+            </div>
+            <!-- Sections Column -->
+            <div>
+                <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Sections</h4>
+                <ul class="mt-4 space-y-2 text-sm">
+                    <li><a href="#events" class="transition-colors duration-200 hover:text-white">Events Grid</a></li>
+                    <li><a href="#contact" class="transition-colors duration-200 hover:text-white">Location & Hours</a></li>
+                    <li><a href="#get-started" class="transition-colors duration-200 hover:text-white">Get Started</a></li>
+                </ul>
+            </div>
+            <!-- Details Column -->
+            <div>
+                <h4 class="text-sm font-semibold text-white uppercase tracking-wider">Details</h4>
+                <p class="mt-4 text-sm">Built with Tailwind CSS v3 using responsive layouts, custom animations, and interactive components.</p>
+            </div>
+        </div>
+        
+        <!-- Copyright and Legal Links with Top Border -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-800 flex flex-col sm:flex-row items-center justify-between text-xs">
+            <p>&copy; 2027 FlowApp, Inc. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 sm:mt-0">
+                <a href="#" class="transition-colors duration-200 hover:text-white">Privacy Policy</a>
+                <a href="#" class="transition-colors duration-200 hover:text-white">Terms of Service</a>
+                <a href="#" class="transition-colors duration-200 hover:text-white">Cookie Settings</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 8. Fixed Chat Widget at Bottom-Right -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button class="bg-orange-500 hover:bg-orange-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-transform hover:scale-105 duration-200">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+            </svg>
+        </button>
+    </div>
+
+</body>
+</html>
